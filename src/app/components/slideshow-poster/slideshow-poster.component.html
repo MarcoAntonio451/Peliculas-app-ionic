@@ -1,0 +1,12 @@
+<swiper [pagination]="true" [scrollbar]="true"
+ [pagination]="true"
+  [scrollbar]="true"
+  [slidesPerView]="3.3"
+  [freeMode]="true">
+
+  <ng-template swiperSlide *ngFor="let pelicula of peliculas">
+<ion-card (click)="Detalle(pelicula.id!)">
+  <ion-img class="poster" [src]="pelicula.poster_path! | imagen "></ion-img>
+</ion-card>
+    </ng-template>
+</swiper>
